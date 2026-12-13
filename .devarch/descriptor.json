@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "version": "10.3.0",
+  "capabilities": [
+    "base"
+  ],
+  "initializedAt": "2026-12-13T22:40:43Z",
+  "documentationStandard": "always"
+}
