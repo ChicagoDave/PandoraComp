@@ -1,7 +1,7 @@
 # Project Profile
 
 **Generated**: 2026-12-13
-**Repository**: genai-comp (/Users/david/repos/genai-comp)
+**Repository**: pandoracomp (/Users/david/repos/pandoracomp) — remote https://github.com/ChicagoDave/PandoraComp.git
 
 ## Domains
 
