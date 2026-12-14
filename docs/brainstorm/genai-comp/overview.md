@@ -31,6 +31,12 @@ Stated by the owner on 2026-12-13:
 - The story is the target. A model's involvement counts when it is in the story or the coding of the game; art and music are enhancements (R8).
 - It is a competition for GenAI-involved games only. Games made without GenAI belong in Spring Thing or IFComp, which places this competition beside those two, not in place of them (R8).
 
+Stated by the owner on 2026-12-14:
+
+> eventually the website will be hosted in the repo, though I have no inclination to define that right now
+
+- The competition's website will eventually be hosted in this repository. The owner has chosen not to define it for now.
+
 ## Rules
 
 Rules are recorded in the owner's words as stated, then refined below each one.
@@ -389,7 +395,7 @@ Raised by Claude on 2026-12-13 at the owner's request. None of these is a decisi
 
 ## Open Questions
 
-- What does "host" mean for this repository — the rules text only, a public website, or submission and judging as well?
+- What this repository hosts: the website, eventually (owner, 2026-12-14). Defining it — what the site covers, and whether submission and judging run from here — waits until the owner takes it up; it is deferred by the owner's choice, not blocked.
 - Which kinds of GenAI involvement are in bounds, and which are out? (The rules have not been enumerated yet.)
 - Why does this competition need to exist alongside the existing IF competitions?
 - What is the competition's name? The owner looked for a name honoring the inventors of the technology and found the eight transformer authors hard to name it after (2026-12-13). Candidates raised by Claude, none chosen and none checked for clashes with existing events: "Attention" (from the paper's title, "Attention Is All You Need"); "Jill Anna" (an exact anagram of the eight authors' first initials: Ashish, Noam, Niki, Jakob, Llion, Aidan, Łukasz, Illia); "Eliza" (Joseph Weizenbaum's 1966 conversation program, the work of one person).
