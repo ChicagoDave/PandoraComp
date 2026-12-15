@@ -1,5 +1,7 @@
 # PandoraComp
 
+![A hand holds open a wooden box on a writing desk at night; ribbons of glowing text rise from it and branch like paths, beside a green terminal prompt.](assets/banner.jpeg)
+
 This repository holds the working documents for a new interactive fiction competition for games made with generative AI. Entries are admitted under a stated set of rules, not "anything goes".
 
 ## Status
@@ -14,6 +16,7 @@ The rules are in draft and none of them is in force. Ten rules, nine entry types
 | [`docs/brainstorm/genai-comp/overview.md`](docs/brainstorm/genai-comp/overview.md) | The working record: how each rule was reached, and what is still open |
 | [`docs/brainstorm/genai-comp/adversarial-assessment.md`](docs/brainstorm/genai-comp/adversarial-assessment.md) | A hostile reading of the first rules draft |
 | [`docs/context/`](docs/context/) | Session summaries and the project profile |
+| [`assets/`](assets/) | The banner image, made with Gemini, and [the prompt that produced it](assets/banner.prompt.md) |
 
 Open items are tracked in this repository's GitHub issues.
 
